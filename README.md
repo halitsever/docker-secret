@@ -4,7 +4,7 @@
 <img src="https://halitsever-api.vercel.app/api/repo-title?title=Docker+Secret">
 
 <p align="center">
-🧰 Utility for retrieving docker secrets.<br>
+Utility for retrieving docker secrets.<br>
 <br/>
 <br/>
 </p>
@@ -17,7 +17,7 @@
 <img src="https://halitsever-api.vercel.app/api/details"/>
 </a>
 
-- 🐳 [**Docker**](#) - You can access secrets from docker's secrets file on nodejs
+- [**Docker**](#) - You can access secrets from docker's secrets file on nodejs
 
 <a align="center" >
 <img src="https://halitsever-api.vercel.app/api/installation"/>
